@@ -200,18 +200,14 @@ export function MenuSection() {
 
                 {/* Custom Tab Buttons - native buttons for bulletproof mobile touch */}
                 <div className="max-w-6xl mx-auto">
-                    <div
-                        className="flex gap-2 sm:gap-3 mb-8 sm:mb-12 md:mb-16 overflow-x-auto pb-2 scrollbar-hide snap-x snap-mandatory sm:flex-wrap sm:justify-center sm:overflow-visible"
-                        style={{ WebkitOverflowScrolling: "touch" }}
-                    >
+                    <div className="flex flex-wrap justify-center gap-2 sm:gap-3 mb-8 sm:mb-12 md:mb-16">
                         {menuData.map((category) => (
                             <button
                                 key={category.id}
                                 type="button"
                                 onClick={() => setActiveTab(category.id)}
                                 className={`
-                                    flex flex-col items-center gap-1.5 px-4 sm:px-6 py-3 sm:py-4 rounded-2xl border font-medium
-                                    min-w-[90px] sm:min-w-[110px] md:min-w-[120px] snap-center shrink-0 sm:shrink
+                                    flex flex-col items-center gap-1 sm:gap-1.5 px-3 sm:px-6 py-2.5 sm:py-4 rounded-xl sm:rounded-2xl border font-medium
                                     transition-all duration-200 touch-manipulation select-none cursor-pointer
                                     ${activeTab === category.id
                                         ? "bg-white text-primary border-white shadow-xl scale-105"
@@ -221,7 +217,7 @@ export function MenuSection() {
                                 style={{ WebkitTapHighlightColor: "transparent" }}
                             >
                                 {category.icon}
-                                <span className="text-xs sm:text-sm tracking-wide whitespace-nowrap">{category.title}</span>
+                                <span className="text-[11px] sm:text-sm tracking-wide whitespace-nowrap">{category.title}</span>
                             </button>
                         ))}
                     </div>
